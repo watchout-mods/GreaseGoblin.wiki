@@ -1,4 +1,4 @@
-# Block guild invites
+## Block guild invites
 
 Blocks all incoming guild invites. You will still hear the sound and a chat message will be posted, but you will not see an invite window pop up. This one was actually a bit nifty as the goblin seems to get the event before the blizzard frame does.
 
@@ -18,7 +18,7 @@ self.Frame:SetScript("OnUpdate", function(self)
 end);
 ```
 
-# Spell interrupt barker
+## Spell interrupt barker
 
 Sends a chat message each time you successfully interrupt an enemy
 
@@ -31,7 +31,7 @@ if event == "SPELL_INTERRUPT" and src == self.Me then
 end
 ```
 
-# Hide death popup after reload
+## Hide death popup after reload
 
 ```
 -- OnLoad: true
@@ -40,7 +40,7 @@ if not UnitIsDead("player") then
 end
 ```
 
-# Map coordinates
+## Map coordinates
 
 Shows coordinates on world-map
 
