@@ -2,7 +2,7 @@
 
 Blocks all incoming guild invites. You will still hear the sound and a chat message will be posted, but you will not see an invite window pop up. This one was actually a bit nifty as the goblin seems to get the event before the blizzard frame does.
 
-```
+```lua
 -- OnEvent: GUILD_INVITE_REQUEST
 GuildInviteFrame:UnregisterEvent("GUILD_INVITE_REQUEST");
 GuildInviteFrame:Hide();
@@ -22,7 +22,7 @@ end);
 
 Sends a chat message each time you successfully interrupt an enemy
 
-```
+```lua
 -- OnEvent: COMBAT_LOG_EVENT_UNFILTERED
 local e,_,event,_,src,_,_,_,_,t,_,_,_,_,_,_,sp = ...
 if event == "SPELL_INTERRUPT" and src == self.Me then
@@ -33,7 +33,7 @@ end
 
 ## Hide death popup after reload
 
-```
+```lua
 -- OnLoad: true
 if not UnitIsDead("player") then
     StaticPopup1:Hide()
@@ -44,7 +44,7 @@ end
 
 Shows coordinates on world-map
 
-```
+```lua
 -- Name: Map Coordinates
 -- Description: Shows player coordinates on the map
 -- Prototype: true
