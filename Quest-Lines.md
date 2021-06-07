@@ -34,6 +34,38 @@ qq(15, 40672);
 qq(15, 40614);
 ```
 
+## Legionfall Questline
+```lua
+-- https://www.wowhead.com/quest=46730/armies-of-legionfall
+local qq = function(seq, id, desc)
+    local title = desc
+            or C_QuestLog.GetTitleForQuestID(id)
+            or "try again?";
+    local isCompleted = C_QuestLog.IsQuestFlaggedCompleted(id)
+            and "|cff00ff00done|r" or "____";
+    print(("%s. [%s] |cffffaa00|Hquest:%d:-1|h[%s]|h|r")
+            :format(tostring(seq), isCompleted, id, title));
+end
+
+qq(1, 46730);
+qq(2, 46734);
+qq(3, 46286);
+qq(4, 46832);
+qq(5, 46845);
+qq(6, 46245);
+qq(7, 46244);
+qq(8, 46247);
+qq(9, 47137);
+qq(10, 46251);
+qq(11, 47139);
+qq(12, 46248);
+qq(13, 46252);
+qq(14, 46769);
+qq(15, 46250);
+qq(16, 46249);
+qq(17, 46246);
+```
+
 ## Feral Legion Legendary
 
 ```lua
