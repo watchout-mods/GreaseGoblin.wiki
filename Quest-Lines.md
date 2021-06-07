@@ -1,3 +1,39 @@
+## Balance of Power Questline
+```lua
+local qq = function(seq, id, desc)
+    local title = desc
+            or C_QuestLog.GetTitleForQuestID(id)
+            or "try again?";
+    local isCompleted = C_QuestLog.IsQuestFlaggedCompleted(id)
+            and "|cff00ff00done|r" or "____";
+    print(("%s. [%s] |cffffaa00|Hquest:%d:-1|h[%s]|h|r")
+            :format(tostring(seq), isCompleted, id, title));
+end
+
+qq(1, 43496);
+qq(2, 40668);
+qq(3, 43517);
+qq(3, 43514);
+qq(3, 43518);
+qq(4, 43519);
+qq(5, 43520);
+qq(5, 43521);
+qq(6, 43522);
+qq(6, 43527);
+qq(7, 43523);
+qq(8, 40673);
+qq(9, 43525);
+qq(9, 40675);
+qq(9, 43524);
+qq(10, 40678);
+qq(11, 43526);
+qq(12, 40603);
+qq(13, 40608);
+qq(14, 40613);
+qq(15, 40672);
+qq(15, 40614);
+```
+
 ## Feral Legion Legendary
 
 ```lua
